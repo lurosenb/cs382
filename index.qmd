@@ -183,7 +183,7 @@ output:
 
   <tr>
     <td>Week 14 (Dec 7 and Dec 10)</td>
-    <td><strong><i>Project Presentations</i></strong></td>
+    <td><strong><a href="https://drive.google.com/file/d/11su7ILql4w7ykET3DSp21EGKLx85O52n/view?usp=sharing">Project Presentations (Exam Review)</a></strong></td>
     <td><strong><i>Final Exam</i></strong></td>
     <td class="lab-col"><a href="labs.html">Final review</a></td>
     <td><a href="project.html">Presentations (Mon, in class) | Final paper due (Fri Dec 11, 11:59pm)</a></td>
